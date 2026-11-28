@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="For All YouTube は、チャンネル運営者が動画の準備、アップロード、公開状態の確認を行うための運営者管理ツールです。">
+  <title>For All YouTube | YouTubeチャンネル運営ツール</title>
+  <style>
+    :root{color-scheme:light;--ink:#172033;--muted:#526078;--blue:#2457d6;--line:#dce4f0;--paper:#f5f8fd}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Yu Gothic UI",Meiryo,sans-serif;line-height:1.75}
+    a{color:var(--blue)}.wrap{width:min(100% - 40px,1040px);margin:auto}
+    header{background:#fff;border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:.01em;color:var(--ink);text-decoration:none;font-size:19px}.navlinks{display:flex;gap:22px}.navlinks a{font-size:14px;text-decoration:none}
+    main{padding:62px 0 72px}.hero{padding:50px 0 54px}.eyebrow{color:var(--blue);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px}
+    h1{font-size:clamp(36px,6vw,62px);line-height:1.15;letter-spacing:-.035em;margin:16px 0 22px;max-width:800px}
+    .lead{font-size:19px;color:var(--muted);max-width:760px}.trust{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+    .pill{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 13px;font-size:13px;color:#34445f}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:23px}
+    .card h2{font-size:18px;margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:15px}
+    .notice{margin-top:26px;padding:20px 22px;border-left:4px solid var(--blue);background:#eaf0ff;border-radius:8px;color:#33415e}
+    footer{background:#fff;border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footlinks{display:flex;gap:18px}
+    @media(max-width:700px){.nav{height:auto;padding:18px 0;align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}main{padding-top:30px}.hero{padding:36px 0}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav">
+    <a class="brand" href="./">For All YouTube</a>
+    <nav class="navlinks" aria-label="サイト内ナビゲーション"><a href="#about">ツールについて</a><a href="privacy.html">プライバシー</a><a href="terms.html">利用条件</a></nav>
+  </div></header>
+  <main class="wrap">
+    <section class="hero" id="about">
+      <div class="eyebrow">YouTube Channel Operations</div>
+      <h1>チャンネル運営を、正確で確認しやすく。</h1>
+      <p class="lead">For All YouTube は、運営者が許可したYouTubeチャンネルについて、動画の準備、アップロード、公開状態の確認を支援する運営者管理ツールです。対象チャンネルを確認してから処理し、動画のタイトル、説明、タグ、公開設定を運営者の指示に沿って扱います。</p>
+      <div class="trust"><span class="pill">運営者による実行管理</span><span class="pill">チャンネル確認を実施</span><span class="pill">Googleデータを広告目的に利用しません</span></div>
+    </section>
+    <section class="grid" aria-label="主な機能">
+      <article class="card"><h2>チャンネルの確認</h2><p>OAuthで接続されたチャンネルの識別情報を確認し、意図したチャンネルに対して処理するために使用します。</p></article>
+      <article class="card"><h2>動画のアップロード支援</h2><p>アップロード機能を有効にした実行では、運営者が指定した動画とメタデータをYouTubeへ送信します。</p></article>
+      <article class="card"><h2>処理結果の確認</h2><p>YouTubeが返す動画ID、処理状態、公開設定などを確認し、実行結果を把握できるようにします。</p></article>
+    </section>
+    <section class="notice">
+      <strong>Google / YouTubeとの関係</strong><br>
+      For All YouTube は独立した運営者管理ツールです。GoogleまたはYouTubeが提供、認定、推奨するサービスではありません。Googleユーザーデータの利用方法は<a href="privacy.html">プライバシーポリシー</a>に記載しています。
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span>© 2026 For All YouTube</span><div class="footlinks"><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用条件</a><a href="https://github.com/shihuiarenjinba-png">運営者プロフィール</a></div></div></footer>
+</body>
+</html>
