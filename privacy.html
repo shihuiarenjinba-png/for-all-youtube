@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="For All YouTubeのプライバシーポリシー。YouTube APIを通じて扱うデータとその利用方法を説明します。">
+<title>プライバシーポリシー | For All YouTube</title>
+<style>
+:root{--ink:#172033;--muted:#526078;--blue:#2457d6;--line:#dce4f0;--paper:#f5f8fd}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Yu Gothic UI",Meiryo,sans-serif;line-height:1.8}a{color:var(--blue)}header,footer{background:#fff;border-color:var(--line)}header{border-bottom:1px solid var(--line)}.wrap{width:min(100% - 40px,900px);margin:auto}.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;color:var(--ink);text-decoration:none}.nav a:last-child{font-size:14px}main{padding:42px 0 70px}.paper{background:#fff;border:1px solid var(--line);border-radius:16px;padding:clamp(22px,5vw,54px)}h1{font-size:clamp(30px,5vw,42px);line-height:1.25;margin:0 0 6px}.date,.intro{color:var(--muted)}.date{font-size:14px}.intro{margin:25px 0}h2{font-size:21px;margin:32px 0 8px}li{margin:5px 0}footer{border-top:1px solid var(--line);padding:20px 0;font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="./">For All YouTube</a><a href="./">ホームへ戻る</a></div></header>
+<main class="wrap"><article class="paper">
+<h1>プライバシーポリシー</h1>
+<p class="date">最終更新日：2026年11月28日</p>
+<p class="intro">本ポリシーは、For All YouTube（以下「本ツール」）がGoogle OAuthおよびYouTube Data APIを通じて扱う情報について説明します。本ツールは運営者が管理する動画運用ワークフローです。このウェブサイト自体には、Googleログイン、入力フォーム、ユーザー登録機能はありません。</p>
+<h2>1. 取得・処理する情報</h2>
+<p>運営者がOAuthでアクセスを許可した場合、本ツールは機能の実行に必要な範囲で次の情報を処理します。</p>
+<ul>
+<li>接続したYouTubeチャンネルのIDとチャンネル名。意図したチャンネルか確認するために使います。</li>
+<li>確認処理で参照する動画ID、動画の公開状態、処理状態など。</li>
+<li>アップロード機能を有効にして実行する場合、運営者が選んだ動画ファイル、タイトル、説明、タグ、公開設定。</li>
+</ul>
+<p>機能ごとに、YouTubeのアップロード用スコープ（<code>youtube.upload</code>）、チャンネル管理用スコープ（<code>youtube</code>）、または読み取り専用確認用スコープ（<code>youtube.readonly</code>）を使用します。読み取り専用確認では動画の投稿や変更を行いません。本ツールはGmail、Google Drive、連絡先、検索履歴にはアクセスしません。</p>
+<h2>2. 利用目的</h2>
+<p>情報は、OAuthで接続されたチャンネルの確認、運営者が指定した動画のアップロード、送信したメタデータと公開設定の反映確認、および処理結果の表示にのみ使用します。Googleユーザーデータを広告・プロファイリングに利用したり、販売したりしません。</p>
+<h2>3. 保存とセキュリティ</h2>
+<p>このウェブサイトはGoogleユーザーデータやOAuthトークンを受け取りません。認証情報は、運営者が選択した実行環境（ローカル環境またはGitHub Actionsの暗号化シークレット）で管理し、公開リポジトリに含めない運用です。実行に必要な情報はAPI呼び出しの間に処理されます。</p>
+<p>実行結果の一部（チャンネルID、動画ID、処理状態、運営者が指定したタイトル等）が、実行環境のログに記録される場合があります。GitHub Actionsを利用する場合のログ保持は、GitHubリポジトリの設定に従います。本ツール専用のGoogleユーザーデータ用データベースは設けていません。</p>
+<h2>4. 第三者への提供</h2>
+<p>動画ファイルとメタデータは、運営者がアップロードを実行した場合にYouTubeへ送信されます。API通信を提供するGoogleおよび、ワークフロー実行にGitHub Actionsを選んだ場合のGitHubが、それぞれのサービス提供に必要な範囲で情報を処理します。法令に基づく場合を除き、これら以外の第三者へGoogleユーザーデータを販売または共有しません。</p>
+<h2>5. 保持と削除</h2>
+<p>チャンネル情報や動画の状態は、本ツール内に独立したデータベースとして保存しません。アップロード済み動画とそのメタデータはYouTube上に残り、運営者はYouTube Studioから公開設定の変更や削除を行えます。実行ログは利用した実行環境の保持設定に従います。</p>
+<h2>6. アクセス権の取り消し</h2>
+<p>Googleアカウントの<a href="https://myaccount.google.com/permissions">サードパーティ アクセス管理</a>から本ツールへのアクセスを取り消せます。あわせて、運営者が管理する実行環境から該当するOAuth認証情報やシークレットを削除してください。</p>
+<h2>7. Google API Services User Data Policy</h2>
+<p>Google APIから受け取る情報の利用および移転は、該当する範囲で<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>（Limited Use要件を含む）に従います。</p>
+<h2>8. ポリシーの変更・お問い合わせ</h2>
+<p>実際のデータ処理に変更があった場合、本ページを更新します。本ポリシーに関する連絡は、<a href="https://github.com/shihuiarenjinba-png">運営者のGitHubプロフィール</a>からお願いします。</p>
+</article></main>
+<footer><div class="wrap">© 2026 For All YouTube</div></footer>
+</body>
+</html>
